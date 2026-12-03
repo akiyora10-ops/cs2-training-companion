@@ -1,0 +1,52 @@
+{
+  "name": "b1t",
+  "real_name": "Valerii Vakhovskyi",
+  "team": "Natus Vincere",
+  "role": "Rifler",
+  "country": "Ukraine",
+  "mouse": "Logitech G Pro X Superlight",
+  "dpi": 400,
+  "sensitivity": 1.42,
+  "edpi": 568,
+  "resolution": "1280x960",
+  "aspect_ratio": "4:3",
+  "scaling": "Stretched",
+  "refresh_rate": 240,
+  "crosshair_code": "CSGO-9aSdF-1gHjK-4lZxC-8vBnM-2qWrT",
+  "crosshair": {
+    "style": 4,
+    "color": "5",
+    "size": 2,
+    "gap": -3,
+    "thickness": 1,
+    "outline": 1,
+    "dot": 0,
+    "drawoutline": 1,
+    "alpha": 255,
+    "color_r": 255,
+    "color_g": 255,
+    "color_b": 255
+  },
+  "viewmodel": {
+    "fov": 68,
+    "offset_x": 2.5,
+    "offset_y": 0,
+    "offset_z": -1.5,
+    "presetpos": 2
+  },
+  "video_settings": {
+    "mat_motion_blur_enabled": 0,
+    "mat_vsync": 0,
+    "r_dynamic": 0,
+    "mat_antialias": 0,
+    "cl_showfps": 1,
+    "fps_max": 0
+  },
+  "keybinds": {
+    "jump": "MWHEELDOWN",
+    "duck": "CTRL",
+    "use": "E",
+    "drop": "G"
+  },
+  "launch_options": "-novid -fullscreen -forcenovsync -threads 4 -noaafonts -nojoy -nosync -noubershader -allow_third_party_software +mat_queue_mode 2 +cl_forcepreload 1 +fps_max 400 +fps_max_menu 60 +rate 786432 +cl_cmdrate 128 +cl_updaterate 128 +cl_interp_ratio 1 +cl_interp 0"
+}

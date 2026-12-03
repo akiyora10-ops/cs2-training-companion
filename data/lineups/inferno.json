@@ -1,0 +1,546 @@
+{
+  "map": "Inferno",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "Half-Wall Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 517.990 2518.773 279.031",
+      "setang": "setang -57.485 -98.518 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Half-Wall Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 463.031 2683.970 164.031",
+      "setang": "setang -3.600 -42.241 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bottom Banana Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 863.969 2410.985 140.084",
+      "setang": "setang 6.672 -124.665 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Bottom+Banana+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Half-Wall Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 537.221 3094.028 213.029",
+      "setang": "setang 8.058 -91.876 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Top Banana Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 381.029 3513.946 164.489",
+      "setang": "setang -5.960 -72.147 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Top+Banana+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Long One-Way Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1293.031 1227.966 181.031",
+      "setang": "setang -43.813 -40.723 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Long+One-Way+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Lurk Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1915.027 1235.969 219.088",
+      "setang": "setang 9.286 -45.246 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+A+Lurk+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Top Banana Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2407.969 625.582 165.191",
+      "setang": "setang -31.599 137.351 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Top+Banana+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bottom Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2407.969 625.582 165.191",
+      "setang": "setang -27.240 177.407 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Bottom+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2472.350 2005.970 134.505",
+      "setang": "setang -30.846 -141.310 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2493.000 2090.000 132.551",
+      "setang": "setang -29.183 -140.089 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2456.830 2153.160 132.077",
+      "setang": "setang -26.088 -138.392 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2353.000 1977.000 135.519",
+      "setang": "setang -34.511 -140.194 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke #5",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2397.000 2079.000 132.768",
+      "setang": "setang -30.030 -138.868 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant FaZe Smoke #6",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2292.060 2027.690 135.957",
+      "setang": "setang -27.227 -137.786 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Instant+FaZe+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1946.031 1235.962 174.233",
+      "setang": "setang -18.462 -53.554 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+A+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Long One-Way Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1946.031 1235.967 174.233",
+      "setang": "setang 1.587 -164.734 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+A+Long+One-Way+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Resmoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2496.970 969.946 172.307",
+      "setang": "setang -29.907 -159.784 0.000",
+      "aim": "standing M1+M2 jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Mid+Resmoke+Smoke+lineup"
+    },
+    {
+      "name": "Half-Wall Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 498.756 1874.808 136.031",
+      "setang": "setang -55.178 4.203 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Car Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 517.990 2518.773 279.031",
+      "setang": "setang -13.656 -32.912 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "FalleN Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1040.947 2779.964 129.103",
+      "setang": "setang -4.281 -136.612 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+FalleN+Flash+Flash+lineup"
+    },
+    {
+      "name": "Car Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 463.031 2683.970 164.031",
+      "setang": "setang 1.882 -47.616 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Flash+Flash+lineup"
+    },
+    {
+      "name": "Oranges Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 498.957 2439.062 167.031",
+      "setang": "setang -16.354 162.875 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Oranges+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Half-Wall Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 748.031 1880.031 144.031",
+      "setang": "setang -54.131 178.186 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Car Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 814.878 2305.312 136.031",
+      "setang": "setang 6.437 -123.550 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Car Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 537.220 3094.031 213.029",
+      "setang": "setang -20.017 -84.782 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Flash+Flash+lineup"
+    },
+    {
+      "name": "Coffins Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 539.956 3330.432 167.031",
+      "setang": "setang -6.865 -82.158 0.000",
+      "aim": "standing M2 W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Coffins+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Coffins Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 698.760 3513.930 148.655",
+      "setang": "setang -15.569 -135.401 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Coffins+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Top Mid Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1954.029 -117.943 290.531",
+      "setang": "setang -14.135 139.922 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Top+Mid+Flash+Flash+lineup"
+    },
+    {
+      "name": "Short Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 2142.961 -236.747 97.978",
+      "setang": "setang -16.446 119.806 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Short+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Short Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 2445.079 -226.045 102.031",
+      "setang": "setang -14.304 158.697 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Site Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 2020.009 1204.805 171.036",
+      "setang": "setang 5.560 -95.938 0.000",
+      "aim": "walking M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+A+Site+Flash+Flash+lineup"
+    },
+    {
+      "name": "Top Mid Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1778.063 1248.802 169.531",
+      "setang": "setang -27.672 -132.805 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Top+Mid+Flash+Flash+lineup"
+    },
+    {
+      "name": "Window Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -669.531 512.759 -29.184",
+      "setang": "setang -13.396 42.668 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Window+Flash+Flash+lineup"
+    },
+    {
+      "name": "Window Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -374.339 761.091 -2.572",
+      "setang": "setang -27.643 42.682 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Window+Flash+Flash+lineup"
+    },
+    {
+      "name": "Banana Retake Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 256.032 434.031 92.031",
+      "setang": "setang 3.914 105.549 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Banana+Retake+Flash+Flash+lineup"
+    },
+    {
+      "name": "Car Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 517.990 2518.773 279.031",
+      "setang": "setang -13.333 -143.440 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Car Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 463.063 2683.970 164.031",
+      "setang": "setang 2.036 -126.009 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Close Banana Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 863.965 2280.736 140.084",
+      "setang": "setang 9.148 -138.960 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Close+Banana+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Deep Banana Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 745.903 2235.613 136.031",
+      "setang": "setang -7.792 -124.345 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Deep+Banana+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Tree Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 863.969 2410.985 140.084",
+      "setang": "setang 7.318 -127.129 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Tree+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "2nd Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1512.968 717.969 130.530",
+      "setang": "setang -7.885 -151.834 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+2nd+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1382.073 562.832 117.843",
+      "setang": "setang -4.620 174.347 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Small Pit Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1915.029 1235.969 219.088",
+      "setang": "setang 11.781 -80.729 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Small+Pit+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Far Site Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1946.040 1235.969 174.234",
+      "setang": "setang 5.793 -95.953 0.000",
+      "aim": "standing M1+M2 W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Far+Site+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Close Site Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1946.031 1235.969 174.233",
+      "setang": "setang -23.237 -89.455 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Close+Site+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Small Pit Incendiary #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 2427.754 1113.654 169.031",
+      "setang": "setang 9.271 -103.483 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Small+Pit+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Car Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 436.031 2656.962 164.031",
+      "setang": "setang -1.752 -130.075 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Boiler + Apartments Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -384.869 -90.215 22.031",
+      "setang": "setang -8.254 3.507 0.000",
+      "aim": "running M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Boiler+%2B+Apartments+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Banana Retake Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -121.879 780.068 58.126",
+      "setang": "setang -20.727 45.603 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Banana+Retake+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Car Molotov #3",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 139.408 954.697 82.032",
+      "setang": "setang -14.197 86.651 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Car+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Banana Retake Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 256.032 434.031 92.031",
+      "setang": "setang 12.536 107.270 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Banana+Retake+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Corner Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -53.969 1332.031 104.031",
+      "setang": "setang -18.619 47.176 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Corner+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Sandbags Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 174.598 1399.302 102.321",
+      "setang": "setang -11.904 56.293 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Sandbags+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Broom HE/Molotov",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 778.622 2078.897 136.031",
+      "setang": "setang -11.334 -143.930 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Broom+HE%2FMolotov+HE+lineup"
+    },
+    {
+      "name": "Anti-Rush HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 863.968 2385.112 140.084",
+      "setang": "setang -22.545 -125.456 0.000",
+      "aim": "running M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Anti-Rush+HE+HE+lineup"
+    },
+    {
+      "name": "Half-Wall HE/Flash",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 863.937 2448.831 140.084",
+      "setang": "setang -11.300 -120.845 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Half-Wall+HE%2FFlash+HE+lineup"
+    },
+    {
+      "name": "Deep Banana HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 537.275 3093.487 263.031",
+      "setang": "setang 14.892 -100.579 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Deep+Banana+HE+HE+lineup"
+    },
+    {
+      "name": "Mexico HE #1",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 1512.968 717.969 130.530",
+      "setang": "setang -4.420 148.377 0.000",
+      "aim": "sideways running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Mexico+HE+%231+HE+lineup"
+    },
+    {
+      "name": "Mexico HE #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 1512.969 244.031 133.031",
+      "setang": "setang -7.099 -162.358 0.000",
+      "aim": "sideways running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Inferno+Mexico+HE+%232+HE+lineup"
+    }
+  ]
+}

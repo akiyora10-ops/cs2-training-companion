@@ -1,0 +1,456 @@
+{
+  "map": "Cache",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "Connector Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2772.512 52.892 1608.031",
+      "setang": "setang -13.321 -179.180 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Connector+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Boost Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 2300.937 199.966 1616.030",
+      "setang": "setang -10.811 153.193 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Boost+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1793.969 833.924 1612.031",
+      "setang": "setang -5.251 -160.269 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Connector+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Lurk Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1863.255 150.714 1610.644",
+      "setang": "setang -14.550 153.079 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Mid+Lurk+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 614.028 -142.967 1718.380",
+      "setang": "setang -4.805 172.592 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Connector+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1315.949 1587.969 1704.031",
+      "setang": "setang -14.938 -135.126 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Connector+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Cross Waterfall Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1315.942 1587.969 1704.031",
+      "setang": "setang -31.570 -165.174 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Cross+Waterfall+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Criss-Cross Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1765.531 193.915 1611.983",
+      "setang": "setang -11.919 173.991 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Criss-Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Criss-Cross Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1765.531 311.379 1611.983",
+      "setang": "setang -11.550 -174.551 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Criss-Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Highway Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1764.036 513.722 1608.031",
+      "setang": "setang -22.484 166.007 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Highway+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Cross Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1764.055 500.714 1612.003",
+      "setang": "setang -16.401 152.209 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Site Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1764.055 500.714 1612.003",
+      "setang": "setang -18.295 139.735 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Site+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Cross Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 660.689 1414.734 1700.031",
+      "setang": "setang -1.309 127.015 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Cross Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 162.063 2154.221 1688.031",
+      "setang": "setang -11.350 -60.167 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Cross Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1201.450 -691.968 1609.032",
+      "setang": "setang -21.298 -130.962 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Cross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B CT Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 325.713 -787.656 1612.031",
+      "setang": "setang -20.097 133.882 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+CT+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Heaven Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 287.630 -755.445 1612.031",
+      "setang": "setang -36.467 138.317 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Heaven+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B CT Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 823.968 -1435.969 1612.031",
+      "setang": "setang -2.233 160.316 0.000",
+      "aim": "standing M1+M2 W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+CT+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Highway Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 661.465 -142.939 1689.906",
+      "setang": "setang -9.070 138.357 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Highway+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 665.520 682.537 1700.031",
+      "setang": "setang -13.459 99.510 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Site Flash/Molotov",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 162.051 2076.031 1688.031",
+      "setang": "setang 2.399 -24.003 0.000",
+      "aim": "crouched W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Site+Flash%2FMolotov+Flash+lineup"
+    },
+    {
+      "name": "B Main Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 973.375 -745.656 1609.032",
+      "setang": "setang 3.850 -119.273 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "Checkers Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 660.331 -940.258 1612.032",
+      "setang": "setang -9.532 136.823 0.000",
+      "aim": "standing/walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Checkers+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Pipe Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 823.954 -1435.939 1612.031",
+      "setang": "setang -32.263 153.810 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Pipe+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -423.969 1728.982 1688.031",
+      "setang": "setang -11.934 -1.911 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Flash #3",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -423.959 2245.968 1688.031",
+      "setang": "setang 9.610 -33.435 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Flash #4",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -484.999 1437.969 1688.031",
+      "setang": "setang -15.492 10.455 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "Squeeky Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -80.128 1186.745 1688.031",
+      "setang": "setang -11.950 69.929 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Squeeky+Flash+Flash+lineup"
+    },
+    {
+      "name": "Sandbags Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 105.935 -142.951 1612.031",
+      "setang": "setang -37.819 86.997 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Sandbags+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -839.950 -27.993 1612.031",
+      "setang": "setang -16.829 -60.143 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "Front Red Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -93.703 620.279 1636.344",
+      "setang": "setang -11.793 85.680 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Front+Red+Flash+Flash+lineup"
+    },
+    {
+      "name": "White box Molotov / Highway GOD flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 999.613 526.031 1748.726",
+      "setang": "setang -8.975 -175.928 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+White+box+Molotov+%2F+Highway+GOD+flash+Flash+lineup"
+    },
+    {
+      "name": "A Site Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1315.926 1243.933 1686.242",
+      "setang": "setang -13.402 149.426 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Site+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Site Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 292.813 2076.059 1688.031",
+      "setang": "setang -35.886 -152.236 0.000",
+      "aim": "crouched M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+A+Site+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1765.531 193.915 1611.983",
+      "setang": "setang -11.858 179.334 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Mid+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Main GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1453.961 -602.031 1612.032",
+      "setang": "setang -18.249 -166.296 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Main+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Sandbags Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1737.947 957.932 1612.031",
+      "setang": "setang 4.096 -128.822 0.000",
+      "aim": "sideways running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Sandbags+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Vent Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1315.926 1243.933 1686.242",
+      "setang": "setang -20.544 -118.357 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Vent+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "White Box Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1866.433 587.969 1608.031",
+      "setang": "setang 5.867 -175.644 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+White+Box+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Quad Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 628.974 1499.445 1700.031",
+      "setang": "setang -2.849 136.656 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Quad+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Checkers Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 660.331 -940.258 1612.032",
+      "setang": "setang -7.084 138.302 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Checkers+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Headshot+Default Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 823.954 -1435.939 1612.031",
+      "setang": "setang -24.516 171.012 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Headshot%2BDefault+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Boost Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -432.412 -32.049 1666.781",
+      "setang": "setang 2.788 25.204 0.000",
+      "aim": "running M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Boost+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Forklift Molotov/Flash",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 408.941 2315.932 1688.031",
+      "setang": "setang -6.329 -120.220 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Forklift+Molotov%2FFlash+Molotov+lineup"
+    },
+    {
+      "name": "NBK Molotov/Flash (through smoke)",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 809.660 1399.031 1700.031",
+      "setang": "setang -5.467 143.750 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+NBK+Molotov%2FFlash+%28through+smoke%29+Molotov+lineup"
+    },
+    {
+      "name": "Catwalk Corner Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1315.942 1327.679 1704.031",
+      "setang": "setang -40.675 -177.195 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Catwalk+Corner+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Forklift Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 162.043 2303.969 1688.031",
+      "setang": "setang -3.453 -87.988 0.000",
+      "aim": "walk infront of door handle, then open & standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Forklift+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Sandbags Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1451.896 957.969 1612.031",
+      "setang": "setang 4.451 -128.999 0.000",
+      "aim": "W+D running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Sandbags+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Main HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -315.968 -472.049 1796.031",
+      "setang": "setang 21.979 -23.384 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+B+Main+HE+HE+lineup"
+    },
+    {
+      "name": "Boost HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -57.031 454.966 1663.790",
+      "setang": "setang -17.587 3.555 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Cache+Boost+HE+HE+lineup"
+    }
+  ]
+}

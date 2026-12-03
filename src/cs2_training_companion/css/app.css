@@ -1,0 +1,148 @@
+Screen {
+    background: #0d1117;
+}
+
+#topbar {
+    dock: top;
+    height: 3;
+    background: #161b22;
+    color: #f0f6fc;
+    padding: 0 2;
+}
+
+#app-title {
+    text-style: bold;
+    color: #ff6b35;
+}
+
+#section-indicator {
+    color: #58a6ff;
+    text-align: right;
+}
+
+#sidebar {
+    dock: left;
+    width: 26;
+    background: #161b22;
+    border-right: solid #30363d;
+}
+
+#main-panel {
+    padding: 1 2;
+}
+
+#bottombar {
+    dock: bottom;
+    height: 2;
+    background: #161b22;
+    color: #8b949e;
+    padding: 0 2;
+}
+
+Button.nav {
+    width: 100%;
+    margin: 1 0;
+    background: #21262d;
+    border: none;
+    color: #c9d1d9;
+}
+
+Button.nav.-active {
+    background: #ff6b35;
+    color: #0d1117;
+    text-style: bold;
+}
+
+.panel {
+    background: #161b22;
+    border: solid #30363d;
+    padding: 1;
+    margin: 1 0;
+}
+
+.title {
+    text-style: bold;
+    color: #ff6b35;
+}
+
+.subtitle {
+    color: #8b949e;
+}
+
+.good {
+    color: #3fb950;
+}
+
+.warn {
+    color: #d29922;
+}
+
+.bad {
+    color: #f85149;
+}
+
+.code {
+    background: #010409;
+    color: #7ee787;
+    border: solid #30363d;
+    padding: 1;
+}
+
+DataTable {
+    height: 1fr;
+}
+
+.input-label {
+    color: #c9d1d9;
+    text-style: bold;
+}
+
+#settings-wizard {
+    height: 1fr;
+}
+
+#step-switcher {
+    height: 1fr;
+}
+
+.step {
+    padding: 0 1;
+}
+
+.field-row {
+    height: auto;
+}
+
+.field {
+    width: 1fr;
+    padding-right: 1;
+}
+
+#wizard-message {
+    height: 2;
+    padding: 0 1;
+}
+
+#wizard-footer {
+    height: 3;
+    padding: 0 1;
+    background: #161b22;
+    border-top: solid #30363d;
+}
+
+#wizard-footer Button {
+    margin: 0 1 0 0;
+}
+
+#crosshair-preview {
+    height: 7;
+    text-align: center;
+}
+
+#export-summary {
+    height: 14;
+}
+
+.status {
+    padding: 0 1;
+}

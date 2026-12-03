@@ -1,0 +1,465 @@
+{
+  "map": "Train",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "Instant Gate Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2000.000 1434.233 -171.969",
+      "setang": "setang -27.320 -25.259 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Gate+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Sandwich Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2000.000 1434.233 -171.969",
+      "setang": "setang -18.896 -26.645 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Sandwich+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Sandwich Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2033.000 1362.233 -171.969",
+      "setang": "setang -34.188 -22.079 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Sandwich+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Second Lane Smoke v1",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1152.949 -974.044 -100.969",
+      "setang": "setang -7.129 -5.865 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+Second+Lane+Smoke+v1+Smoke+lineup"
+    },
+    {
+      "name": "B Second Lane Smoke v2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1040.966 -1112.362 -153.969",
+      "setang": "setang 3.111 24.100 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+Second+Lane+Smoke+v2+Smoke+lineup"
+    },
+    {
+      "name": "B Connector Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1152.969 -1037.310 -100.643",
+      "setang": "setang -60.675 12.585 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+Connector+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B First Lane Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1145.964 -762.245 -96.209",
+      "setang": "setang 14.214 -13.263 0.000",
+      "aim": "crouched throw line-up while standing",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+First+Lane+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Gate smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1627.047 1479.969 -170.969",
+      "setang": "setang -30.954 -24.135 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Gate+smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1883.031 1479.968 -170.969",
+      "setang": "setang -31.666 -36.176 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Connector+smoke+Smoke+lineup"
+    },
+    {
+      "name": "Sandwich Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1755.031 1479.968 -170.969",
+      "setang": "setang -20.883 -26.651 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Sandwich+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "E-box/Cross Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1844.969 1479.969 -170.969",
+      "setang": "setang -17.534 -25.343 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+E-box%2FCross+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bombtrain Smokewall #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1883.028 1479.972 -170.969",
+      "setang": "setang -33.133 -38.603 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Bombtrain+Smokewall+%232+Smoke+lineup"
+    },
+    {
+      "name": "Bombtrain Smokewall #1",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1716.969 1479.968 -170.969",
+      "setang": "setang -49.065 -35.845 0.000",
+      "aim": "standing Jumpthrow (use long CH)",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Bombtrain+Smokewall+%231+Smoke+lineup"
+    },
+    {
+      "name": "Instant Gate Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1955.000 1326.000 -171.969",
+      "setang": "setang -48.187 -62.990 0.000",
+      "aim": "Run left until crosshair meets green bar then Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Gate+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Top Six Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1340.031 1463.981 -169.972",
+      "setang": "setang -52.899 -31.163 0.000",
+      "aim": "standing Jumpthrow (use +3x on long CH)",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Top+Six+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1340.033 1463.984 -169.973",
+      "setang": "setang -41.349 -48.912 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Connector+smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Gate Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1916.000 1456.233 -171.969",
+      "setang": "setang -25.379 -26.840 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Gate+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Sandwich Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1916.000 1456.233 -171.969",
+      "setang": "setang -24.563 -24.838 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Instant+Sandwich+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Pog Dog Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -629.969 -430.965 -207.481",
+      "setang": "setang -82.945 110.576 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Pog+Dog+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Ramp Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -464.342 -873.161 -318.969",
+      "setang": "setang -1.982 -177.383 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Pop Dog Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -384.621 -336.035 -214.969",
+      "setang": "setang -49.718 132.642 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Pop+Dog+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Sandwich Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -747.170 442.594 -215.969",
+      "setang": "setang -17.674 -11.239 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Sandwich+Flash+Flash+lineup"
+    },
+    {
+      "name": "E-box Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -873.967 812.962 -215.969",
+      "setang": "setang -15.723 -65.200 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+E-box+Flash+Flash+lineup"
+    },
+    {
+      "name": "E-box solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -809.528 613.064 -215.969",
+      "setang": "setang 4.096 -62.283 0.000",
+      "aim": "running M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+E-box+solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main GOD flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -562.512 1581.730 -210.094",
+      "setang": "setang -9.425 -85.024 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+A+Main+GOD+flash+Flash+lineup"
+    },
+    {
+      "name": "E-box support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -427.967 1777.969 -209.969",
+      "setang": "setang -10.117 -91.888 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+E-box+support+Flash+Flash+lineup"
+    },
+    {
+      "name": "T-Mid Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 198.459 -281.208 -215.969",
+      "setang": "setang -4.512 142.344 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+T-Mid+Flash+Flash+lineup"
+    },
+    {
+      "name": "T-Mid Pop Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 287.838 -196.032 -215.969",
+      "setang": "setang 8.716 143.535 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+T-Mid+Pop+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ivy Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 453.362 -253.968 -215.969",
+      "setang": "setang -9.148 52.009 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Ivy+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ivy Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 873.465 -236.961 -211.969",
+      "setang": "setang -15.231 80.572 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Ivy+Flash+Flash+lineup"
+    },
+    {
+      "name": "Brown Halls Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 135.030 -961.049 -310.358",
+      "setang": "setang -0.381 -177.257 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Brown+Halls+Flash+Flash+lineup"
+    },
+    {
+      "name": "Pop Dog Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 972.954 317.342 -211.969",
+      "setang": "setang 11.287 -156.028 0.000",
+      "aim": "running jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Pop+Dog+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ivy Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 794.088 417.928 -211.969",
+      "setang": "setang 6.607 37.842 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Ivy+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ivy Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 283.476 1655.514 -210.492",
+      "setang": "setang -7.402 -11.039 0.000",
+      "aim": "running throw release when yellow bin on edge of screen",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Ivy+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Pop Dog Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 147.188 271.211 -215.969",
+      "setang": "setang -12.151 -136.102 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Pop+Dog+Flash+Flash+lineup"
+    },
+    {
+      "name": "B flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1152.965 -1153.969 -100.969",
+      "setang": "setang 12.583 9.812 0.000",
+      "aim": "standing M1+M2 jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+flash+Flash+lineup"
+    },
+    {
+      "name": "Summit/Thomas Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1152.969 -1037.310 -100.643",
+      "setang": "setang -7.822 -3.986 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Summit%2FThomas+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B connector (+barrels) molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1152.969 -1153.963 -100.969",
+      "setang": "setang 12.614 9.813 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+connector+%28%2Bbarrels%29+molotov+Molotov+lineup"
+    },
+    {
+      "name": "Lower B Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1007.965 954.964 -129.493",
+      "setang": "setang -23.162 -87.130 0.000",
+      "aim": "run up ALL stairs, then running M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Lower+B+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Catwalk Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -640.031 -1682.029 -152.739",
+      "setang": "setang -19.772 -6.495 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Catwalk+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "A Bombtrain Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -719.332 525.005 -215.969",
+      "setang": "setang -19.542 -23.967 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+A+Bombtrain+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Back Six Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -719.332 525.005 -215.969",
+      "setang": "setang -8.623 1.120 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Back+Six+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Pop Dog Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -873.967 832.969 -215.969",
+      "setang": "setang -16.145 -64.135 0.000",
+      "aim": "move right, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Pop+Dog+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "T-Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 349.823 -568.812 -215.587",
+      "setang": "setang 6.376 119.813 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+T-Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "White Halls Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 529.274 -636.364 -215.969",
+      "setang": "setang -9.482 172.283 0.000",
+      "aim": "running Jumpthrow (window needs to be closed)",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+White+Halls+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Ivy Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1224.031 1743.969 -210.606",
+      "setang": "setang -11.765 -111.899 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Ivy+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "T-Mid HE Nade",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 233.800 -297.629 -215.969",
+      "setang": "setang 11.026 145.772 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+T-Mid+HE+Nade+HE+lineup"
+    },
+    {
+      "name": "T-Mid HE Nade #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 290.054 -116.103 -141.969",
+      "setang": "setang -6.099 146.833 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+T-Mid+HE+Nade+HE+lineup"
+    },
+    {
+      "name": "Anti Pop Dog HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -873.966 795.057 -215.969",
+      "setang": "setang -14.707 -63.010 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Anti+Pop+Dog+HE+HE+lineup"
+    },
+    {
+      "name": "B halls HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -764.531 -901.474 -213.192",
+      "setang": "setang -30.308 148.106 0.000",
+      "aim": "(1 step) walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+B+halls+HE+HE+lineup"
+    },
+    {
+      "name": "Upper B flash",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 135.062 -1056.146 -330.116",
+      "setang": "setang -23.177 -135.453 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Train+Upper+B+flash+HE+lineup"
+    }
+  ]
+}

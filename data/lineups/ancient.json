@@ -1,0 +1,546 @@
+{
+  "map": "Ancient",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "A Main Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1273.969 -252.033 106.031",
+      "setang": "setang -74.106 136.787 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Main Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1078.595 833.373 68.552",
+      "setang": "setang -16.155 -152.893 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Re-Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1002.417 -140.493 104.136",
+      "setang": "setang 1.882 -24.965 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Main re-Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -220.031 -879.965 164.031",
+      "setang": "setang -20.374 123.597 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Main re-Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -312.033 -689.969 38.913",
+      "setang": "setang -23.694 124.188 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -455.419 302.037 164.194",
+      "setang": "setang -18.014 -116.425 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -192.000 1696.000 26.053",
+      "setang": "setang -17.802 -51.315 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -192.000 1696.000 26.053",
+      "setang": "setang -31.170 -108.404 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -256.000 1728.000 25.603",
+      "setang": "setang -22.669 -49.360 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -256.000 1728.000 25.603",
+      "setang": "setang -26.827 -107.095 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -352.000 1728.000 28.813",
+      "setang": "setang -13.983 -52.131 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -352.000 1728.000 28.813",
+      "setang": "setang -27.181 -105.462 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -448.000 1728.000 30.740",
+      "setang": "setang -14.584 -48.420 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -448.000 1728.000 30.740",
+      "setang": "setang -25.395 -103.013 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke #5",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -512.000 1696.000 26.837",
+      "setang": "setang -17.833 -46.726 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #5",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -512.000 1696.000 26.837",
+      "setang": "setang -26.125 -101.770 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant A Main Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -512.000 1696.000 26.837",
+      "setang": "setang -29.389 -127.673 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+A+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant A Main Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -448.000 1728.000 30.740",
+      "setang": "setang -37.149 -128.310 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Instant+A+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Donut Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1623.964 -172.232 108.327",
+      "setang": "setang -25.945 38.622 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Donut+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Donut Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1623.964 -172.232 108.327",
+      "setang": "setang -26.838 -36.822 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Donut+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1078.595 833.373 68.552",
+      "setang": "setang -13.610 -157.221 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1793.693 665.693 52.031",
+      "setang": "setang -5.376 -132.507 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Heaven Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -372.031 -704.969 32.031",
+      "setang": "setang 0.296 -22.046 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Heaven+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Highway Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -142.134 -694.800 158.249",
+      "setang": "setang -29.410 0.613 0.000",
+      "aim": "running M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Flash+Flash+lineup"
+    },
+    {
+      "name": "Highway Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -794.440 -244.972 75.763",
+      "setang": "setang 6.641 -36.638 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Cubby Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -140.034 -266.471 68.031",
+      "setang": "setang -9.656 -167.595 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Cubby+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -902.063 -234.054 97.031",
+      "setang": "setang -42.396 106.874 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Retake Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -369.180 1494.174 22.957",
+      "setang": "setang -23.670 -144.519 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Retake+Flash+Flash+lineup"
+    },
+    {
+      "name": "Highway Flash/HE",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 140.037 -676.893 153.539",
+      "setang": "setang -9.437 -43.987 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Flash%2FHE+Flash+lineup"
+    },
+    {
+      "name": "Mid Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 475.968 -305.997 188.034",
+      "setang": "setang -41.595 -179.544 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Cave Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 513.790 74.392 154.486",
+      "setang": "setang 0.417 -100.934 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Cave+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Ramp Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 614.303 803.499 114.845",
+      "setang": "setang -18.295 -63.633 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Ramp+Flash+Flash+lineup"
+    },
+    {
+      "name": "Cave Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 561.462 141.031 156.031",
+      "setang": "setang -13.136 -104.777 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cave+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Cave Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1395.963 670.950 131.215",
+      "setang": "setang -15.030 -146.791 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Cave+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Ramp Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1290.705 380.152 124.281",
+      "setang": "setang -26.580 -52.702 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Cave Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 648.049 118.031 134.031",
+      "setang": "setang -21.036 -31.542 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cave+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1857.193 693.101 52.031",
+      "setang": "setang -7.702 -111.840 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+A+Main+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Highway Cubby Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -68.519 -676.034 163.044",
+      "setang": "setang -11.777 -35.715 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Cubby+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -432.473 869.968 105.054",
+      "setang": "setang -15.350 -102.476 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Highway Cubby Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 140.038 -676.858 153.541",
+      "setang": "setang -3.153 -44.109 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Cubby+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Highway Cubby Incendiary/HE",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 648.034 -164.031 127.322",
+      "setang": "setang 15.250 -55.521 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Cubby+Incendiary%2FHE+Molotov+lineup"
+    },
+    {
+      "name": "B Ramp Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 670.963 882.285 111.627",
+      "setang": "setang 7.592 -89.043 0.000",
+      "aim": "sideways running Jumpthrow (release here)",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Ramp+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Highway Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 722.758 669.437 124.429",
+      "setang": "setang 3.018 -94.866 0.000",
+      "aim": "running M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Top B Ramp Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 570.912 782.034 115.169",
+      "setang": "setang 6.992 -60.207 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Top+B+Ramp+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Cubby Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1371.497 -1166.956 -7.055",
+      "setang": "setang -25.764 45.849 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cubby+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Heaven Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1205.969 -787.041 48.726",
+      "setang": "setang -10.071 0.764 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Heaven+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Default Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2078.687 251.611 88.031",
+      "setang": "setang -14.564 45.936 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Default+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Heaven Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -216.032 -2443.969 -152.105",
+      "setang": "setang -23.971 89.005 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Heaven+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Pillar/Cave Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 608.032 -677.614 111.436",
+      "setang": "setang 0.581 83.700 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Pillar%2FCave+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Cubby Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 608.028 -676.063 111.523",
+      "setang": "setang -16.462 52.827 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Cubby+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Site Afterplant Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 755.294 -859.959 80.366",
+      "setang": "setang 3.029 82.699 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Site+Afterplant+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Cave Control Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 739.969 -571.808 122.691",
+      "setang": "setang 5.270 67.183 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cave+Control+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Cave Control Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 227.963 -658.270 154.031",
+      "setang": "setang -1.029 52.044 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cave+Control+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Pillar Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1255.940 -1483.953 28.698",
+      "setang": "setang -0.061 110.289 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Pillar+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid HE nade",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -468.816 384.990 160.396",
+      "setang": "setang -2.691 -105.644 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+HE+nade+HE+lineup"
+    },
+    {
+      "name": "Box HE/Flash",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 997.347 -176.496 123.891",
+      "setang": "setang 11.504 -33.038 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Box+HE%2FFlash+HE+lineup"
+    },
+    {
+      "name": "Highway HE nade",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 648.037 320.564 121.014",
+      "setang": "setang -10.378 -77.267 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Highway+HE+nade+HE+lineup"
+    },
+    {
+      "name": "B Ramp HE nade",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 1186.730 663.010 123.078",
+      "setang": "setang -7.207 -88.215 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+B+Ramp+HE+nade+HE+lineup"
+    },
+    {
+      "name": "Mid Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1235.967 -1318.668 -18.336",
+      "setang": "setang -34.357 71.281 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Mid+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "Cave HE/Molotov",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 282.320 -820.371 153.031",
+      "setang": "setang -9.891 137.563 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Ancient+Cave+HE%2FMolotov+HE+lineup"
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "map": "Dust2",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "B Window Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1273.969 2575.969 70.397",
+      "setang": "setang -78.315 169.283 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Window+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Suicide Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -319.139 2283.818 -117.094",
+      "setang": "setang -8.935 -92.530 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Suicide+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Tunnels Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -971.222 2553.094 -4.309",
+      "setang": "setang -25.641 -142.213 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Tunnels+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Long Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1365.467 567.318 -77.188",
+      "setang": "setang -24.440 123.521 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+A+Long+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Long Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1646.540 1971.139 1.031",
+      "setang": "setang -32.023 -128.830 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Long Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1004.969 2379.971 27.468",
+      "setang": "setang -24.631 -102.234 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Top Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1004.972 2379.970 27.469",
+      "setang": "setang -42.973 -115.894 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Top+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Short Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1235.969 2561.034 99.602",
+      "setang": "setang -13.537 -146.227 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Short+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1141.000 -808.000 116.686",
+      "setang": "setang -41.749 74.342 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1076.000 -843.000 116.789",
+      "setang": "setang -40.656 75.843 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant B Doors Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1015.000 -808.000 116.083",
+      "setang": "setang -23.639 94.226 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Instant+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Mid Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1181.000 -754.000 120.181",
+      "setang": "setang -29.922 71.954 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Instant+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Window Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1044.031 -1059.969 128.407",
+      "setang": "setang -18.403 93.193 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Window+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Doors Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1044.031 -1059.969 128.407",
+      "setang": "setang -28.521 93.132 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Doors Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1151.686 -734.210 120.676",
+      "setang": "setang -20.679 91.292 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Doors Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1517.969 -172.030 130.837",
+      "setang": "setang -25.962 84.437 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Doors Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1332.006 491.838 8.031",
+      "setang": "setang -59.888 88.719 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Doors+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Window Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1332.026 491.966 8.031",
+      "setang": "setang -49.986 89.089 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Window+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Upper Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1199.969 1343.031 -106.131",
+      "setang": "setang -22.265 -23.132 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Upper+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Retake Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1273.971 2575.969 70.397",
+      "setang": "setang -13.509 3.728 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Retake+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -57.969 2010.031 -121.436",
+      "setang": "setang -11.673 8.679 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -760.031 2066.028 -109.246",
+      "setang": "setang -29.198 173.945 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Short Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 698.951 2444.031 97.432",
+      "setang": "setang -7.561 -115.911 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+A+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1646.540 1971.139 1.031",
+      "setang": "setang -5.874 -129.307 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1254.072 1306.417 1.084",
+      "setang": "setang -36.563 75.569 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1248.594 2038.033 2.009",
+      "setang": "setang -41.472 -76.059 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "Goose Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1176.912 3059.961 129.050",
+      "setang": "setang -48.032 -130.633 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Goose+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Retake Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1056.972 2138.031 -6.149",
+      "setang": "setang 7.632 168.302 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Retake+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Lower Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1575.036 1038.750 35.314",
+      "setang": "setang 3.912 22.742 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Lower+Flash+Flash+lineup"
+    },
+    {
+      "name": "B GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1886.129 1196.615 32.037",
+      "setang": "setang -9.978 102.309 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Doors Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -117.799 371.198 -0.908",
+      "setang": "setang -3.923 103.078 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Doors+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Short Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -520.715 1382.036 -110.969",
+      "setang": "setang -38.943 -6.552 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+A+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Solo Flash #3",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -275.031 1345.503 -121.654",
+      "setang": "setang -39.221 58.032 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Short Flash #3",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -168.326 1016.962 1.542",
+      "setang": "setang 0.169 91.456 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+A+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 363.966 -384.395 6.348",
+      "setang": "setang -6.391 52.658 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Flash+Flash+lineup"
+    },
+    {
+      "name": "Late Long Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 637.998 -186.745 -1.858",
+      "setang": "setang -18.168 89.693 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Late+Long+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Retake Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1273.971 2575.969 70.397",
+      "setang": "setang 0.921 15.925 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Retake+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Big-Box Retake Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1062.031 2070.031 66.031",
+      "setang": "setang 9.003 158.841 0.000",
+      "aim": "standing M1+M2 W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Big-Box+Retake+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Catwalk Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -148.646 2139.998 -126.577",
+      "setang": "setang -2.602 -139.455 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Catwalk+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Car Retake Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -971.222 2553.094 -4.309",
+      "setang": "setang -23.639 -131.325 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Car+Retake+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Long Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1318.477 1256.697 1.031",
+      "setang": "setang -0.339 -143.084 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Long+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Blue Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1452.418 1387.166 -10.603",
+      "setang": "setang -14.954 -134.400 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Blue+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Retake Big Box Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -337.031 2423.950 -87.117",
+      "setang": "setang 0.567 179.889 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Retake+Big+Box+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Fence Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2185.969 1059.031 39.656",
+      "setang": "setang 10.198 63.707 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+B+Fence+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -446.019 -357.511 0.401",
+      "setang": "setang -5.636 90.136 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Catwalk Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -491.928 -293.904 0.534",
+      "setang": "setang -18.588 78.644 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Catwalk+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid Doors Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -520.715 1382.036 -110.969",
+      "setang": "setang -28.533 46.824 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Doors+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "CT Boost Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -569.969 1670.031 -115.841",
+      "setang": "setang -3.003 53.472 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+CT+Boost+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Car Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 847.169 790.035 47.031",
+      "setang": "setang 6.240 53.345 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Car+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "A Ramp Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 273.031 1890.115 99.018",
+      "setang": "setang -19.401 34.365 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+A+Ramp+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Goose Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 489.969 1943.967 96.031",
+      "setang": "setang -23.035 55.205 0.000",
+      "aim": "move left, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Goose+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Double Box + Elevator Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1593.969 1149.588 1.351",
+      "setang": "setang 2.267 114.041 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Double+Box+%2B+Elevator+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid Lurk Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -556.031 1334.030 -108.309",
+      "setang": "setang -47.000 64.363 0.000",
+      "aim": "crouch, then M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Lurk+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid Lurk Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -275.028 1345.334 -122.772",
+      "setang": "setang -32.355 137.422 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Lurk+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "X-Box Jump HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -148.646 2139.998 -126.577",
+      "setang": "setang -2.602 -139.455 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+X-Box+Jump+HE+HE+lineup"
+    },
+    {
+      "name": "Mid Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -618.034 2549.987 -81.839",
+      "setang": "setang -9.271 -80.178 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Mid+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "X-Box Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -618.035 2549.987 -81.839",
+      "setang": "setang -6.237 -67.119 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+X-Box+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "Short HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 385.769 1785.322 103.031",
+      "setang": "setang -6.160 -116.773 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Short+HE+HE+lineup"
+    },
+    {
+      "name": "Xbox HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -595.478 2102.037 -117.944",
+      "setang": "setang -7.207 -68.137 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Dust2+Xbox+HE+HE+lineup"
+    }
+  ]
+}

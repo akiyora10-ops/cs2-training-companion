@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS2 Pro Training Companion</title>
+  <style>
+    :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#c9d1d9; --muted:#8b949e; --accent:#ff6b35; --green:#3fb950; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 72px 0 48px; text-align: center; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 3rem; color: #fff; margin-bottom: 12px; }
+    h1 span { color: var(--accent); }
+    .tagline { color: var(--muted); font-size: 1.2rem; max-width: 720px; margin: 0 auto 24px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 6px; }
+    .btn-primary { background: var(--accent); color: #0d1117; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); background: var(--panel); }
+    section { padding: 56px 0; }
+    h2 { font-size: 2rem; margin-bottom: 24px; color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .card h3 { color: var(--accent); margin-bottom: 8px; }
+    .card p { color: var(--muted); }
+    pre { background: #010409; border: 1px solid var(--border); padding: 16px; border-radius: 8px; overflow-x: auto; color: #7ee787; }
+    .muted { color: var(--muted); }
+    footer { padding: 32px 0; border-top: 1px solid var(--border); color: var(--muted); text-align: center; }
+    code { background: #21262d; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>CS2 <span>Pro Training Companion</span></h1>
+      <p class="tagline">A terminal-based TUI app that guides beginners through CS2 settings, pro configs, grenade lineups, hardware checks, and training routines.</p>
+      <a class="btn btn-primary" href="https://github.com/akiyora10-ops/cs2-training-companion/releases/latest">Download for Windows</a>
+      <a class="btn btn-secondary" href="https://github.com/akiyora10-ops/cs2-training-companion">View on GitHub</a>
+      <a class="btn btn-secondary" href="#install">Install from source</a>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2>Features</h2>
+    <div class="grid">
+      <div class="card"><h3>Settings Wizard</h3><p>Step-by-step mouse/DPI, resolution, crosshair with live preview, video, viewmodel, sensitivity converter, and config export.</p></div>
+      <div class="card"><h3>Pro Configs</h3><p>Browse 40 pro player configs with search, favorites, and copy full .cfg or current CS2 crosshair share codes.</p></div>
+      <div class="card"><h3>Grenade Lineups</h3><p>579 lineups across 10 maps with smoke/flash/molotov/HE filters, favorites, setpos/setang commands, and practice .cfg export.</p></div>
+      <div class="card"><h3>Settings Profiles</h3><p>Save named wizard configurations and reload them whenever you want to experiment.</p></div>
+      <div class="card"><h3>Hardware Setup</h3><p>Get a gear score and recommendations based on your mouse, monitor, and mousepad.</p></div>
+      <div class="card"><h3>Training Routine</h3><p>Weekly schedule, progress tracking, streaks, and history stored locally in JSON.</p></div>
+    </div>
+  </section>
+
+  <section class="container" id="install">
+    <h2>Install</h2>
+    <p class="muted" style="margin-bottom:12px;">Windows users can skip Python entirely and download <code>cs2-companion.exe</code> from the <a href="https://github.com/akiyora10-ops/cs2-training-companion/releases/latest">latest release</a>.</p>
+    <pre><code>git clone https://github.com/akiyora10-ops/cs2-training-companion.git
+cd cs2-training-companion
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
+pip install -e .
+cs2-companion</code></pre>
+    <p class="muted" style="margin-top:12px;">Or run directly: <code>python -m cs2_training_companion.main</code></p>
+    <p class="muted" style="margin-top:12px;">Lineup positions are derived from Valve's grenade annotations via the open-source <a href="https://github.com/moodiness/cs2-nades-helper">cs2-nades-helper</a> export. Everything runs locally and offline.</p>
+  </section>
+
+  <section class="container">
+    <h2>Controls</h2>
+    <div class="card">
+      <p><strong>Tab</strong> navigate · <strong>Enter/Space</strong> activate · <strong>?</strong> help · <strong>q</strong> quit</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">CS2 Pro Training Companion · Built with Python + Textual · Open source on GitHub</div>
+  </footer>
+</body>
+</html>

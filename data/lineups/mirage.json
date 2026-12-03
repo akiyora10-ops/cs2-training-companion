@@ -1,0 +1,537 @@
+{
+  "map": "Mirage",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "B Apartments Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2415.968 -115.757 -161.772",
+      "setang": "setang -26.858 44.112 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Apartments+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Palace Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2398.918 543.969 -165.719",
+      "setang": "setang -29.845 -47.559 0.000",
+      "aim": "crouched line-up, then running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palace+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Deep B Apartments Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2392.064 596.053 -127.969",
+      "setang": "setang -9.747 -0.083 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Deep+B+Apartments+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Apartments Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2005.487 -2029.960 -294.200",
+      "setang": "setang -30.369 76.103 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Apartments+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Astralis Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1776.000 -1976.000 -263.969",
+      "setang": "setang -25.641 41.393 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Instant+Astralis+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Deep B Apartments Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1710.969 -1208.031 -255.077",
+      "setang": "setang -38.454 71.906 0.000",
+      "aim": "standing D-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Deep+B+Apartments+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Ramp Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1119.969 -1527.967 -159.050",
+      "setang": "setang -14.642 0.243 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+A+Ramp+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Palace Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1711.969 -761.034 -167.969",
+      "setang": "setang -32.448 -38.912 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palace+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Ramp Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -897.687 -2352.143 -167.969",
+      "setang": "setang 0.647 35.440 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+A+Ramp+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Ramp Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -929.670 -2323.475 -167.969",
+      "setang": "setang -12.120 33.438 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+A+Ramp+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Palace Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -955.998 -2584.859 -167.969",
+      "setang": "setang -7.515 61.127 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palace+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Deep A Ramp Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -554.268 -2154.677 -179.969",
+      "setang": "setang -8.100 42.507 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Deep+A+Ramp+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector re-Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -911.737 -2534.903 -167.969",
+      "setang": "setang -21.035 79.547 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Connector+re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Catwalk Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -752.031 292.969 -163.423",
+      "setang": "setang -0.262 -90.840 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Catwalk+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Palace Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 151.968 -2071.969 -167.969",
+      "setang": "setang -32.925 104.723 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palace+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Window Lurk Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1398.968 -1255.969 -167.969",
+      "setang": "setang -16.474 149.022 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Window+Lurk+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Front-Site Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1398.967 -1255.969 -167.969",
+      "setang": "setang -19.185 149.647 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Front-Site+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Back-Site Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 1398.969 -1255.969 -167.969",
+      "setang": "setang -22.403 159.833 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Back-Site+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Apartments Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1999.969 -247.969 -158.973",
+      "setang": "setang -19.373 75.573 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Apartments+Flash+Flash+lineup"
+    },
+    {
+      "name": "Flash lineup",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2415.968 -115.757 -161.772",
+      "setang": "setang -21.175 60.313 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Apartments Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2415.969 -115.757 -161.772",
+      "setang": "setang 6.221 49.682 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Apartments+Flash+Flash+lineup"
+    },
+    {
+      "name": "Triple Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1186.524 -1191.970 -167.969",
+      "setang": "setang -39.946 -72.826 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Triple+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "Underpass Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1120.031 -967.467 -167.969",
+      "setang": "setang -14.803 114.675 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Underpass+Flash+Flash+lineup"
+    },
+    {
+      "name": "Connector Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1013.756 295.966 -165.128",
+      "setang": "setang 7.272 -67.866 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Connector+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "Bottom Con Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -724.794 -2182.908 -179.969",
+      "setang": "setang -7.900 89.117 0.000",
+      "aim": "walking/running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Bottom+Con+Flash+Flash+lineup"
+    },
+    {
+      "name": "Palm Tree Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -814.295 -2300.999 -175.276",
+      "setang": "setang -17.710 63.506 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palm+Tree+Flash+Flash+lineup"
+    },
+    {
+      "name": "Vase Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -554.969 -2103.693 -179.969",
+      "setang": "setang -14.303 34.130 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Vase+Flash+Flash+lineup"
+    },
+    {
+      "name": "Top Con Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -798.436 -2223.252 -179.969",
+      "setang": "setang -18.555 81.765 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Top+Con+Flash+Flash+lineup"
+    },
+    {
+      "name": "Underpass Push Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1009.398 -156.716 -367.969",
+      "setang": "setang -45.000 88.032 0.000",
+      "aim": "look straight up, then running M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Underpass+Push+Flash+Flash+lineup"
+    },
+    {
+      "name": "Underpass Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -936.032 -200.031 -363.969",
+      "setang": "setang -69.990 0.499 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Underpass+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Palace Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 0.860 -2116.365 -39.969",
+      "setang": "setang -12.871 -56.283 0.000",
+      "aim": "running M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Palace+Flash+Flash+lineup"
+    },
+    {
+      "name": "Tetris Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 100.045 -1948.571 -167.969",
+      "setang": "setang -57.487 0.449 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Tetris+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 151.969 -1914.032 -167.969",
+      "setang": "setang -10.825 -104.252 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "L Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2202.326 511.399 -167.969",
+      "setang": "setang -13.690 -20.381 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+L+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "L Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2198.969 89.031 -159.969",
+      "setang": "setang -24.840 4.644 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+L+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Entry Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1038.555 554.404 -79.969",
+      "setang": "setang -6.714 144.935 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Entry+Flash+Flash+lineup"
+    },
+    {
+      "name": "Deep Apartments Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2094.963 390.400 -159.969",
+      "setang": "setang -18.971 30.846 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Deep+Apartments+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Top Mid Boxes Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1247.968 -759.969 -128.969",
+      "setang": "setang -18.249 0.366 0.000",
+      "aim": "move into window smoke, then running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Top+Mid+Boxes+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Top Mid Boxes Incendiary #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1247.967 -856.031 -129.969",
+      "setang": "setang -16.509 0.027 0.000",
+      "aim": "move into window smoke, then running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Top+Mid+Boxes+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "A Ramp Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -897.687 -2352.143 -167.969",
+      "setang": "setang -13.567 44.972 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+A+Ramp+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Default + Ninja Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -618.036 -1274.695 -167.969",
+      "setang": "setang -14.815 -69.842 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Default+%2B+Ninja+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Default Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -759.968 -1126.349 -167.969",
+      "setang": "setang -24.085 -67.349 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Default+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Apartments Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -752.032 -84.417 -161.654",
+      "setang": "setang -33.479 87.218 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+B+Apartments+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Ladder Molotov (through window smoke)",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1071.969 -788.969 -263.969",
+      "setang": "setang -23.069 125.395 0.000",
+      "aim": "move back, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Ladder+Molotov+%28through+window+smoke%29+Molotov+lineup"
+    },
+    {
+      "name": "Bench Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1329.945 815.969 -79.969",
+      "setang": "setang -5.020 -160.568 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Bench+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Empty Pillar Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1537.037 804.296 -47.969",
+      "setang": "setang -2.602 -116.015 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Empty+Pillar+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Van Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1141.102 718.991 -79.969",
+      "setang": "setang -5.405 176.042 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Van+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "L Molotov/Flash",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1969.032 450.031 -159.969",
+      "setang": "setang 8.686 -117.878 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+L+Molotov%2FFlash+Molotov+lineup"
+    },
+    {
+      "name": "Ticket Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -30.467 -1418.031 -167.969",
+      "setang": "setang 3.240 -130.665 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Ticket+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Connector Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -307.299 -614.018 -262.957",
+      "setang": "setang -14.615 -148.852 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Connector+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Jungle Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -968.031 -380.008 -345.961",
+      "setang": "setang -29.244 -114.357 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Jungle+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Ladder Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -388.082 -788.969 -260.727",
+      "setang": "setang 6.930 128.195 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Ladder+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Under Balcony Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 567.927 -2224.033 -39.969",
+      "setang": "setang -9.440 -164.246 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Under+Balcony+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Under Balcony Molotov (through smoke)",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 288.031 -2374.967 -39.969",
+      "setang": "setang 0.604 73.447 0.000",
+      "aim": "move into the corner, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Under+Balcony+Molotov+%28through+smoke%29+Molotov+lineup"
+    },
+    {
+      "name": "Bench Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1207.475 -1247.106 -167.969",
+      "setang": "setang -25.901 -34.587 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Bench+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "A Ramp HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1119.969 -1527.968 -159.049",
+      "setang": "setang -8.497 -1.789 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+A+Ramp+HE+HE+lineup"
+    },
+    {
+      "name": "Window Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1247.969 -924.036 -167.969",
+      "setang": "setang 22.564 57.536 0.000",
+      "aim": "crouched line-up, then standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Window+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "Vase HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -173.505 -2024.182 -167.969",
+      "setang": "setang -1.909 60.987 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Vase+HE+HE+lineup"
+    },
+    {
+      "name": "Connector Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -759.969 -1126.355 -167.969",
+      "setang": "setang -24.145 80.748 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Mirage+Connector+Reveal+HE+HE+lineup"
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "map": "Anubis",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "B Main Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1023.323 800.750 -3.969",
+      "setang": "setang 2.960 -162.345 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Main Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1060.546 776.032 -1.969",
+      "setang": "setang -48.753 2.446 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant T-stairs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -560.000 2192.000 25.031",
+      "setang": "setang -31.478 -58.568 0.000",
+      "aim": "standing jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+T-stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Rugs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -560.000 2192.000 25.031",
+      "setang": "setang -28.182 -43.384 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+Rugs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant T-stairs Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -608.000 2120.000 16.057",
+      "setang": "setang -27.104 -56.365 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+T-stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Rugs Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -608.000 2120.000 16.057",
+      "setang": "setang -37.145 -40.996 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+Rugs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant T-stairs Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -400.000 2192.000 25.031",
+      "setang": "setang -39.409 -62.512 0.000",
+      "aim": "standing jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+T-stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Rugs Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -400.000 2192.000 25.031",
+      "setang": "setang -40.343 -45.434 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+Rugs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant T-stairs Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -476.000 2216.000 25.031",
+      "setang": "setang -31.786 -61.103 0.000",
+      "aim": "standing jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+T-stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Rugs Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -476.000 2216.000 25.031",
+      "setang": "setang -31.385 -45.703 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Instant+Rugs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Deep Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 213.627 1246.525 -30.998",
+      "setang": "setang -6.480 -113.601 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Deep+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Main Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 67.773 1520.032 -29.969",
+      "setang": "setang -60.673 -29.690 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Rugs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos 750.458 1428.521 -87.623",
+      "setang": "setang -33.741 -62.720 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Rugs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Main Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1080.211 1478.109 -30.969",
+      "setang": "setang -20.663 -109.450 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Main+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Dark Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1289.968 1539.969 -30.969",
+      "setang": "setang -1.936 -70.249 0.000",
+      "aim": "walking M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Dark Retake Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -800.821 1175.642 36.031",
+      "setang": "setang -19.537 -114.155 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Temple Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1151.957 -1143.999 64.031",
+      "setang": "setang -24.147 83.611 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Temple+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "CT Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1000.605 -1067.439 72.031",
+      "setang": "setang -6.172 93.161 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+CT+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Main Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1282.635 898.564 0.031",
+      "setang": "setang -13.656 -82.973 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "Dark Solo Flash / Reveal HE nade",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -830.757 313.385 -55.969",
+      "setang": "setang 31.419 -28.451 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Solo+Flash+%2F+Reveal+HE+nade+Flash+lineup"
+    },
+    {
+      "name": "Bridge Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 54.335 786.365 2.031",
+      "setang": "setang -6.329 -17.944 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Bridge+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Water Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 211.378 1399.657 -30.787",
+      "setang": "setang -10.287 -87.676 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Water+Flash+Flash+lineup"
+    },
+    {
+      "name": "Bridge Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 408.232 1247.037 -22.993",
+      "setang": "setang -22.287 -118.453 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Bridge+Flash+Flash+lineup"
+    },
+    {
+      "name": "Boat Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 747.432 1744.571 -39.969",
+      "setang": "setang -18.449 -55.928 0.000",
+      "aim": "crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Boat+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "A Main Solo Flash #1",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1614.479 1460.026 -149.205",
+      "setang": "setang 8.255 -86.927 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Solo+Flash+%231+Flash+lineup"
+    },
+    {
+      "name": "A Main Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 1608.371 1141.880 -145.969",
+      "setang": "setang -13.875 -83.391 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Solo+Flash+%232+Flash+lineup"
+    },
+    {
+      "name": "B Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -959.969 744.046 -1.969",
+      "setang": "setang -63.602 -100.444 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Dark Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -959.969 744.039 -1.969",
+      "setang": "setang -28.613 -98.981 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Water Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -789.963 288.923 -55.969",
+      "setang": "setang 33.125 -32.331 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Water+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Window break flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos 391.970 1477.046 -5.001",
+      "setang": "setang -13.118 -118.481 0.000",
+      "aim": "crouch, then crouched throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Window+break+flash+Flash+lineup"
+    },
+    {
+      "name": "B Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -704.964 496.941 38.059",
+      "setang": "setang -16.351 4.604 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Solo Flash #3",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -578.909 496.970 38.135",
+      "setang": "setang -26.838 173.999 0.000",
+      "aim": "standing M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Solo Flash #4",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -768.500 732.255 35.031",
+      "setang": "setang -13.933 96.704 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Main Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1013.932 1149.957 35.031",
+      "setang": "setang -7.496 -102.982 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Main Push Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1124.057 1236.059 1.031",
+      "setang": "setang 5.563 -114.779 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Main+Push+Flash+Flash+lineup"
+    },
+    {
+      "name": "2nd B Main Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1124.057 1236.059 1.031",
+      "setang": "setang -24.574 -112.380 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+2nd+B+Main+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Push Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 54.790 617.965 0.202",
+      "setang": "setang 2.452 -125.345 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Push+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "T-Stairs Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 58.031 923.968 17.031",
+      "setang": "setang 1.632 -50.901 0.000",
+      "aim": "walking M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+T-Stairs+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "A Main Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 667.969 1379.967 -87.969",
+      "setang": "setang 6.995 -45.590 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Pillar retake molly",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -812.409 1174.068 36.031",
+      "setang": "setang -7.879 -108.211 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Pillar+retake+molly+Molotov+lineup"
+    },
+    {
+      "name": "B Plateau Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1481.965 -333.991 104.408",
+      "setang": "setang -36.498 65.269 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Plateau+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Pillar/Dark Molotov/HE",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1240.751 -2.480 1.375",
+      "setang": "setang -50.216 49.495 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Pillar%2FDark+Molotov%2FHE+Molotov+lineup"
+    },
+    {
+      "name": "Window Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -788.047 -820.743 106.031",
+      "setang": "setang -11.735 62.695 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Window+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Doors Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -662.101 -503.576 64.031",
+      "setang": "setang 11.119 42.421 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Doors+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Doors Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -869.343 -688.852 64.031",
+      "setang": "setang -11.858 55.034 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Doors+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Dark Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -967.278 -769.030 64.031",
+      "setang": "setang -13.136 98.996 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Doors Molotov #3",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -257.771 -104.201 38.031",
+      "setang": "setang 11.026 40.348 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Doors+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Plateau Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -697.570 276.519 -55.969",
+      "setang": "setang -0.893 167.265 0.000",
+      "aim": "walking/running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+Plateau+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Dark Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -446.968 305.969 -119.969",
+      "setang": "setang -20.278 -124.978 0.000",
+      "aim": "move back, then running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Dark+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Window Molotov/Smoke",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 65.292 -379.626 0.267",
+      "setang": "setang -11.088 109.263 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Window+Molotov%2FSmoke+Molotov+lineup"
+    },
+    {
+      "name": "A Site Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 744.064 628.024 -107.969",
+      "setang": "setang 7.022 78.773 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Site+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "A Main Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 850.031 934.969 -188.834",
+      "setang": "setang -16.725 -9.199 0.000",
+      "aim": "running/walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Main+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B plateau molotov #3",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -789.969 52.046 -87.969",
+      "setang": "setang -24.132 74.484 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+B+plateau+molotov+Molotov+lineup"
+    },
+    {
+      "name": "A Site Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos 1276.982 489.042 2.031",
+      "setang": "setang -12.875 102.375 0.000",
+      "aim": "walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+A+Site+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "HE lineup",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -830.757 313.385 -55.969",
+      "setang": "setang 31.419 -28.451 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+HE+HE+lineup"
+    },
+    {
+      "name": "Window Reveal HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 141.031 732.028 -30.746",
+      "setang": "setang -19.632 109.842 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Window+Reveal+HE+HE+lineup"
+    },
+    {
+      "name": "T-stairs HE nade",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 835.969 1726.958 -39.969",
+      "setang": "setang 14.137 -89.846 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+T-stairs+HE+nade+HE+lineup"
+    },
+    {
+      "name": "T-stairs HE nade #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 892.031 1687.957 -59.969",
+      "setang": "setang 10.857 -92.257 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+T-stairs+HE+nade+HE+lineup"
+    },
+    {
+      "name": "Rugs HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos 750.031 1391.357 -87.969",
+      "setang": "setang 5.005 -58.670 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+Rugs+HE+HE+lineup"
+    },
+    {
+      "name": "HE lineup #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1240.751 -2.480 1.375",
+      "setang": "setang -50.231 49.495 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Anubis+HE+HE+lineup"
+    }
+  ]
+}

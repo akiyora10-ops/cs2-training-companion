@@ -1,0 +1,546 @@
+{
+  "map": "Overpass",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "Monster Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2116.467 993.140 484.031",
+      "setang": "setang -15.462 -50.826 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2417.313 203.692 496.032",
+      "setang": "setang -7.669 -79.640 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Left Dildo Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2560.031 -43.970 480.031",
+      "setang": "setang -5.036 6.561 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Left+Dildo+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Stairs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2379.780 140.792 444.085",
+      "setang": "setang -11.535 -42.145 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Monster re-Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1785.027 -302.961 132.031",
+      "setang": "setang -42.520 -23.873 0.000",
+      "aim": "crouched line-up, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Monster+re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Left Dildo Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1288.031 253.284 24.891",
+      "setang": "setang 0.296 -0.854 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Left+Dildo+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Left Dildo Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1288.031 253.284 24.891",
+      "setang": "setang -15.351 49.982 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Left+Dildo+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Monster Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2199.000 740.000 476.031",
+      "setang": "setang -10.961 -41.647 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Instant+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Monster Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2273.000 770.000 476.031",
+      "setang": "setang -22.234 -43.202 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Instant+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Monster Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2343.000 797.000 476.031",
+      "setang": "setang -20.910 -39.999 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Instant+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Monster Smoke #4",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2190.000 817.000 476.031",
+      "setang": "setang -12.902 -46.929 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Instant+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Instant Monster Smoke #5",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2275.000 842.000 476.031",
+      "setang": "setang -14.627 -45.635 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Instant+Monster+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Stairs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -3748.750 -973.226 497.704",
+      "setang": "setang -27.130 47.661 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bank Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -3748.750 -973.226 497.704",
+      "setang": "setang -21.724 57.394 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Bank+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Front Toilets Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2389.666 -2424.752 493.031",
+      "setang": "setang -28.810 100.239 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Front+Toilets+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Stairs Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2533.785 -1457.286 439.133",
+      "setang": "setang -12.902 76.056 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Stairs Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2424.758 -1402.369 436.410",
+      "setang": "setang -9.775 78.929 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bank Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2424.757 -1402.370 436.410",
+      "setang": "setang -16.813 91.834 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Bank+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Connector Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2012.969 -1231.966 244.031",
+      "setang": "setang -32.233 44.276 0.000",
+      "aim": "crouched M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Connector+Flash+Flash+lineup"
+    },
+    {
+      "name": "Fountain GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2292.597 -504.031 393.769",
+      "setang": "setang 1.389 -90.825 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Fountain+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Short Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2018.532 -48.531 132.258",
+      "setang": "setang -16.151 -29.145 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "Toxic Support Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2534.820 839.059 476.031",
+      "setang": "setang -6.221 -9.531 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Toxic+Support+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2838.231 568.413 498.157",
+      "setang": "setang -67.941 -91.862 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Long+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Long Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2603.855 1102.105 484.031",
+      "setang": "setang -18.507 130.599 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Long+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Banana Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2042.249 1012.940 484.031",
+      "setang": "setang 5.035 -95.865 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Banana+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Short Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1489.130 -166.805 132.031",
+      "setang": "setang -4.617 -13.629 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Monster Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -842.531 328.344 100.031",
+      "setang": "setang 6.683 -72.063 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Monster+Flash+Flash+lineup"
+    },
+    {
+      "name": "Toilets flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1456.848 -60.160 132.031",
+      "setang": "setang -6.080 -150.061 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Toilets+flash+Flash+lineup"
+    },
+    {
+      "name": "Banana flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1456.848 -60.160 132.031",
+      "setang": "setang -6.557 -139.265 0.000",
+      "aim": "standing S-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Banana+flash+Flash+lineup"
+    },
+    {
+      "name": "B Short Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1743.843 -10.240 132.031",
+      "setang": "setang 9.302 -44.682 0.000",
+      "aim": "standing M1+M2 W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Short Pipe Flash/HE",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1808.156 -13.561 132.031",
+      "setang": "setang 14.892 -56.262 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+Pipe+Flash%2FHE+Flash+lineup"
+    },
+    {
+      "name": "Party Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2518.555 -2334.316 478.529",
+      "setang": "setang -9.729 -177.050 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Party+Flash+Flash+lineup"
+    },
+    {
+      "name": "Banana Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2233.961 -1324.966 436.031",
+      "setang": "setang -16.752 141.247 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Banana+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2291.536 -632.069 393.195",
+      "setang": "setang 0.311 84.321 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Party Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1559.501 -2397.386 340.531",
+      "setang": "setang 0.034 160.652 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Party+Flash+Flash+lineup"
+    },
+    {
+      "name": "Wood GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1559.972 -729.447 58.263",
+      "setang": "setang -21.696 39.916 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Wood+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Playground Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2277.933 -302.311 390.137",
+      "setang": "setang 0.677 -87.405 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Playground+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Short Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1743.844 -10.205 132.031",
+      "setang": "setang -3.357 -67.450 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Site Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2560.031 -43.969 480.031",
+      "setang": "setang -2.233 2.619 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Site+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Short Pipe Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2019.896 190.946 132.031",
+      "setang": "setang -27.779 -54.208 0.000",
+      "aim": "running M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Short+Pipe+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "A Default Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1744.031 1279.235 359.395",
+      "setang": "setang 10.040 -136.164 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+A+Default+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2199.000 740.000 476.031",
+      "setang": "setang 4.728 -74.166 0.000",
+      "aim": "running Jumpthrow on banana bench",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2273.000 770.000 476.031",
+      "setang": "setang 4.728 -74.166 0.000",
+      "aim": "running Jumpthrow on banana bench",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary #3",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2343.000 797.000 476.031",
+      "setang": "setang 4.728 -74.166 0.000",
+      "aim": "running Jumpthrow on banana bench",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary #4",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2190.000 817.000 476.031",
+      "setang": "setang 4.728 -74.166 0.000",
+      "aim": "running Jumpthrow on banana bench",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary #5",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2275.000 842.000 476.031",
+      "setang": "setang 4.728 -74.166 0.000",
+      "aim": "running Jumpthrow on banana bench",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Truck Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -3678.261 -129.608 518.788",
+      "setang": "setang -13.362 23.914 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Truck+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Dice Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -3777.756 -224.891 521.532",
+      "setang": "setang 6.165 40.751 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Dice+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Divider Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2790.496 -2001.609 476.067",
+      "setang": "setang -9.852 68.575 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Divider+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Stairs Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2424.757 -1402.370 436.410",
+      "setang": "setang 2.637 80.660 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Stairs+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Truck Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2291.536 -632.069 393.195",
+      "setang": "setang 1.173 75.404 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Truck+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Dice Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2278.331 -527.210 390.268",
+      "setang": "setang 1.220 101.524 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Dice+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Party Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1844.031 -2602.967 424.720",
+      "setang": "setang -3.615 139.019 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Party+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Water Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1559.972 -729.447 58.263",
+      "setang": "setang -22.959 69.822 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Water+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Mid HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2875.963 -1314.754 485.064",
+      "setang": "setang 16.820 -42.498 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+HE+HE+lineup"
+    },
+    {
+      "name": "Playground HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2875.969 -1042.532 452.868",
+      "setang": "setang 7.596 -63.380 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Playground+HE+HE+lineup"
+    },
+    {
+      "name": "B Short HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2018.978 -416.034 132.031",
+      "setang": "setang 11.908 -46.348 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+HE+HE+lineup"
+    },
+    {
+      "name": "B Short HE #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2018.978 -416.034 132.031",
+      "setang": "setang -30.181 3.489 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Short+HE+HE+lineup"
+    },
+    {
+      "name": "B Default HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2560.031 -43.970 480.031",
+      "setang": "setang 5.929 -1.262 0.000",
+      "aim": "move back + left, then walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+B+Default+HE+HE+lineup"
+    },
+    {
+      "name": "Mid Molotov",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2387.119 67.085 440.660",
+      "setang": "setang 2.406 -75.893 0.000",
+      "aim": "running Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Overpass+Mid+Molotov+HE+lineup"
+    }
+  ]
+}

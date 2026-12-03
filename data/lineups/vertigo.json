@@ -1,0 +1,546 @@
+{
+  "map": "Vertigo",
+  "source": "Valve grenade annotations (CSAFAP export)",
+  "lineups": [
+    {
+      "name": "B Main Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2633.960 1048.996 11755.919",
+      "setang": "setang 8.535 -72.087 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Main Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2053.574 1096.969 11755.921",
+      "setang": "setang 6.437 -127.109 0.000",
+      "aim": "walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Gap One-Way Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1041.031 -713.966 11818.031",
+      "setang": "setang -37.592 -170.299 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Gap+One-Way+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Yellow Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1063.969 39.969 11776.031",
+      "setang": "setang -21.760 -70.442 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Yellow+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Mid Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1405.485 331.215 11776.031",
+      "setang": "setang -22.160 -138.675 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Main Smoke #3",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1394.157 673.031 11839.031",
+      "setang": "setang -35.833 -157.335 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Stairs Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -1713.031 1096.968 11755.921",
+      "setang": "setang -2.769 -111.865 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Ramp re-Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -90.033 -1454.944 11776.031",
+      "setang": "setang -27.674 151.566 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+A+Ramp+re-Smoke+Smoke+lineup"
+    },
+    {
+      "name": "X-Box Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -146.969 -1417.918 11776.031",
+      "setang": "setang -12.998 160.972 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+X-Box+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Bridge Smoke / Forklift Molotov",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -656.031 -1108.035 11648.031",
+      "setang": "setang 5.932 107.702 0.000",
+      "aim": "go a few steps back, then [smoke:] running throw [molly:] walking throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Bridge+Smoke+%2F+Forklift+Molotov+Smoke+lineup"
+    },
+    {
+      "name": "X-Box Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -503.963 -513.057 11776.031",
+      "setang": "setang -10.534 -140.909 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+X-Box+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Yellow Smoke #2",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -919.027 77.864 11776.031",
+      "setang": "setang -19.019 -90.832 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Yellow+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "A Ramp Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -919.041 18.485 11776.031",
+      "setang": "setang -23.393 -86.358 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+A+Ramp+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Crane Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -63.032 -79.031 11776.031",
+      "setang": "setang -11.008 -113.707 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Crane+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Retake Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -187.031 238.969 11783.031",
+      "setang": "setang -57.057 -118.377 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Retake+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "Lobby Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2205.972 -1530.309 11776.031",
+      "setang": "setang -12.353 37.665 0.000",
+      "aim": "crouch-walking Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Lobby+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Stairs Extinguish/ Lurk Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2100.171 -508.147 11525.949",
+      "setang": "setang -8.442 36.765 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Extinguish%2F+Lurk+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Right Gen Smoke",
+      "side": "Any",
+      "type": "Smoke",
+      "setpos": "setpos -2374.268 -112.955 11552.031",
+      "setang": "setang -62.819 57.580 0.000",
+      "aim": "crouched line-up, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Right+Gen+Smoke+Smoke+lineup"
+    },
+    {
+      "name": "B Stairs Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2314.648 1096.971 11755.922",
+      "setang": "setang -5.464 -92.522 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Stairs Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2056.187 1036.038 11747.597",
+      "setang": "setang -5.895 -109.216 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Stairs Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2217.867 437.968 11744.031",
+      "setang": "setang -31.983 90.122 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Main Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2273.367 544.818 11744.031",
+      "setang": "setang 7.315 -115.886 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "White Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2533.800 623.560 11744.031",
+      "setang": "setang -18.153 -23.945 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+White+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Main Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -2285.336 217.363 11744.031",
+      "setang": "setang -76.738 -90.697 0.000",
+      "aim": "crouched M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Yellow Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1135.968 -1221.969 11776.031",
+      "setang": "setang 0.662 51.780 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Yellow+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1135.968 -1221.969 11776.031",
+      "setang": "setang -13.521 53.998 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Yellow Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1055.967 -1339.031 11784.031",
+      "setang": "setang 2.187 60.903 0.000",
+      "aim": "standing M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Yellow+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp Solo Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1055.967 -1339.031 11784.031",
+      "setang": "setang -2.510 35.570 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Mid Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1780.041 63.881 11776.031",
+      "setang": "setang 7.592 -87.061 0.000",
+      "aim": "running M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "B White Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -1389.969 411.885 11776.031",
+      "setang": "setang 10.106 179.780 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+White+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp Solo Flash #3",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -146.969 -1417.918 11776.031",
+      "setang": "setang -20.590 145.327 0.000",
+      "aim": "standing M1+M2 throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -503.963 -513.057 11776.031",
+      "setang": "setang -18.649 -113.277 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp GOD Flash #2",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -768.031 -390.968 11776.031",
+      "setang": "setang -12.797 -97.353 0.000",
+      "aim": "move right, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "X-Box Solo Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -417.969 -848.015 11805.031",
+      "setang": "setang -56.903 -141.233 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+X-Box+Solo+Flash+Flash+lineup"
+    },
+    {
+      "name": "Ramp Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -953.053 -471.961 11777.031",
+      "setang": "setang -9.579 -83.223 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Flash+Flash+lineup"
+    },
+    {
+      "name": "Gap GOD Flash",
+      "side": "Any",
+      "type": "Flash",
+      "setpos": "setpos -108.969 -431.968 11830.031",
+      "setang": "setang 12.277 -164.018 0.000",
+      "aim": "crouched Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Gap+GOD+Flash+Flash+lineup"
+    },
+    {
+      "name": "B Stairs Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2273.367 544.818 11744.031",
+      "setang": "setang 2.051 -84.389 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Stairs+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Under Stairs Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2633.969 1048.982 11755.921",
+      "setang": "setang 2.298 -84.099 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Under+Stairs+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Yellow Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1135.971 -720.900 11776.031",
+      "setang": "setang -6.483 -78.242 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Yellow+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Mid Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1295.969 980.363 11776.031",
+      "setang": "setang -19.050 -107.265 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Bottom B Stairs Incendiary/HE",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1860.032 438.968 11779.551",
+      "setang": "setang -7.466 -146.971 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Bottom+B+Stairs+Incendiary%2FHE+Molotov+lineup"
+    },
+    {
+      "name": "B Default Incendiary/HE",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1492.802 578.991 11874.031",
+      "setang": "setang -2.014 145.661 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Default+Incendiary%2FHE+Molotov+lineup"
+    },
+    {
+      "name": "Ramp Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -768.031 -390.969 11776.031",
+      "setang": "setang -12.135 -126.622 0.000",
+      "aim": "crouched line-up, then standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "Ramp Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -417.969 -848.015 11805.031",
+      "setang": "setang -60.091 -179.948 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Ramp+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Sandbags Retake Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -187.035 238.969 11783.031",
+      "setang": "setang -17.341 -85.152 0.000",
+      "aim": "running throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Sandbags+Retake+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Default Incendiary",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -815.031 967.966 11776.031",
+      "setang": "setang 8.885 -174.948 0.000",
+      "aim": "standing W-Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Default+Incendiary+Molotov+lineup"
+    },
+    {
+      "name": "B Default Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2374.271 -112.968 11552.031",
+      "setang": "setang -32.712 77.662 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Default+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Flash",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2374.271 -112.971 11552.031",
+      "setang": "setang -37.687 65.573 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Flash+Molotov+lineup"
+    },
+    {
+      "name": "Quad Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2528.969 -186.352 11552.031",
+      "setang": "setang 1.460 85.515 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Quad+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Default Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2529.122 -186.698 11620.031",
+      "setang": "setang 2.738 70.977 0.000",
+      "aim": "crouched Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Default+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Default Molotov #3",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2257.412 -198.740 11620.741",
+      "setang": "setang -29.617 82.742 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Default+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Quad Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2216.965 -295.959 11616.031",
+      "setang": "setang -0.095 99.959 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Quad+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Heaven Molotov",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -2488.251 169.031 11749.031",
+      "setang": "setang 3.823 16.344 0.000",
+      "aim": "standing Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Heaven+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "Heaven Molotov #2",
+      "side": "Any",
+      "type": "Molotov",
+      "setpos": "setpos -1947.531 -295.968 11799.031",
+      "setang": "setang -13.829 61.390 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Heaven+Molotov+Molotov+lineup"
+    },
+    {
+      "name": "B Main HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -2285.336 217.363 11744.031",
+      "setang": "setang 49.114 -53.744 0.000",
+      "aim": "jumping throw (release at apex)",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+B+Main+HE+HE+lineup"
+    },
+    {
+      "name": "Mid HE",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1764.304 155.031 11776.031",
+      "setang": "setang 8.101 -106.244 0.000",
+      "aim": "standing M1+M2 Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+HE+HE+lineup"
+    },
+    {
+      "name": "Mid HE #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1686.781 438.964 11840.027",
+      "setang": "setang -12.427 -106.028 0.000",
+      "aim": "standing throw",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+HE+HE+lineup"
+    },
+    {
+      "name": "Mid HE #3",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1551.969 443.969 11874.031",
+      "setang": "setang 13.383 -113.769 0.000",
+      "aim": "crouched Jumpthrow",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+Mid+HE+HE+lineup"
+    },
+    {
+      "name": "HE lineup",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1860.032 438.968 11779.551",
+      "setang": "setang -7.466 -146.971 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+HE+HE+lineup"
+    },
+    {
+      "name": "HE lineup #2",
+      "side": "Any",
+      "type": "HE",
+      "setpos": "setpos -1492.802 578.991 11874.031",
+      "setang": "setang -2.014 145.661 0.000",
+      "aim": "Match the view angle and throw.",
+      "youtube": "https://www.youtube.com/results?search_query=CS2+Vertigo+HE+HE+lineup"
+    }
+  ]
+}
