@@ -22,6 +22,8 @@ Grab the standalone Windows executable from the
 [latest release](https://github.com/akiyora10-ops/cs2-training-companion/releases/latest)
 (`cs2-companion.exe`) and run it from Windows Terminal. No Python install required.
 
+Landing page: https://akiyora10-ops.github.io/cs2-training-companion/
+
 ## Install from source
 
 ```bash
